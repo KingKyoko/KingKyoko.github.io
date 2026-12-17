@@ -826,6 +826,12 @@ body.dark-mode .course-tags span {
     }
 }
 
+@media (max-width: 600px) {
+    html {
+        scroll-padding-top: 180px;
+    }
+}
+
 .graduation-date {
     display: inline-block;
     background: var(--ice-blue);
@@ -974,6 +980,793 @@ body.dark-mode .experience-date {
 
 @media (prefers-reduced-motion: reduce) {
     .experience-window {
+        transition: none;
+    }
+}
+
+/* AvaOS Resume Section */
+
+.resume-section {
+    max-width: 1200px;
+}
+
+.resume-window {
+    max-width: 750px;
+    margin: 30px auto 0;
+}
+
+.resume-content {
+    padding: 45px 30px;
+    text-align: center;
+}
+
+.resume-icon {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.resume-content h3 {
+    font-size: 2rem;
+    color: var(--espresso);
+    margin: 0 0 10px;
+}
+
+.resume-subtitle {
+    font-family: monospace;
+    font-weight: bold;
+    color: var(--steel-blue);
+}
+
+.resume-content > p {
+    max-width: 520px;
+    margin: 20px auto;
+}
+
+.resume-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 480px) {
+    .resume-content {
+        padding: 25px 15px;
+    }
+
+    .resume-buttons {
+        flex-direction: column;
+    }
+
+    .resume-buttons a {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   AvaOS Sticky Navigation
+   ========================================= */
+
+.desktop-nav {
+    position: sticky;
+    top: 10px;
+    z-index: 1000;
+}
+
+/* Prevent section headings from hiding behind navigation */
+
+html {
+    scroll-padding-top: 120px;
+}
+
+/* =========================================
+   AvaOS Creative Portfolio
+   ========================================= */
+
+.creative-section {
+    max-width: 1200px;
+}
+
+.creative-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.creative-window {
+    min-width: 0;
+    height: 100%;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.creative-window:hover {
+    transform: translateY(-4px);
+    box-shadow: 6px 10px 0 rgba(48, 34, 30, 0.2);
+}
+
+.creative-content {
+    padding: 20px;
+}
+
+/* RETRO MEDIA PREVIEWS */
+
+.creative-preview {
+    min-height: 180px;
+    border: 2px solid var(--border);
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+    color: #201714;
+}
+
+.theatre-preview {
+    background: linear-gradient(135deg, #C9E4ED, #EADCCB);
+}
+
+.music-preview {
+    background: linear-gradient(135deg, #A5C6D3, #EADCCB);
+}
+
+.acting-preview {
+    background: linear-gradient(135deg, #EADCCB, #D5C0AC);
+}
+
+.dance-preview {
+    background: linear-gradient(135deg, #C9E4ED, #A5C6D3);
+}
+
+.costume-preview {
+    background: linear-gradient(135deg, #EADCCB, #C9E4ED);
+}
+
+.creative-preview-icon {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.creative-preview-title {
+    font-family: Georgia, serif;
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+
+.creative-preview-subtitle {
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* CREATIVE DETAILS */
+
+.creative-category {
+    display: inline-block;
+    background: var(--ice-blue);
+    color: #201714;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.creative-content h3 {
+    color: var(--espresso);
+    font-size: 1.5rem;
+    margin: 0 0 10px;
+}
+
+.creative-role {
+    font-family: monospace;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--steel-blue);
+}
+
+.creative-content p {
+    line-height: 1.7;
+}
+
+/* FEATURED COSTUME WINDOW */
+
+.costume-window {
+    grid-column: 1 / -1;
+}
+
+/* DARK MODE */
+
+body.dark-mode .creative-category {
+    color: #201714;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+    .creative-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .costume-window {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .creative-content {
+        padding: 15px;
+    }
+
+    .creative-preview {
+        min-height: 150px;
+    }
+
+    .creative-content h3 {
+        font-size: 1.3rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .creative-window {
+        transition: none;
+    }
+}
+
+/* =========================================
+   AvaOS Contact Section
+   ========================================= */
+
+.contact-section {
+    max-width: 1200px;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 25px;
+    margin-top: 30px;
+    align-items: start;
+}
+
+.contact-window,
+.contact-side-window {
+    min-width: 0;
+}
+
+/* MESSENGER */
+
+.messenger-content {
+    padding: 25px;
+}
+
+.messenger-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: monospace;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.online-dot {
+    width: 10px;
+    height: 10px;
+    background: #4E9A78;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px rgba(78, 154, 120, 0.15);
+}
+
+.chat-bubble {
+    background: var(--ice-blue);
+    color: #201714;
+    border: 2px solid var(--border);
+    border-radius: 12px 12px 12px 3px;
+    padding: 18px;
+    margin-bottom: 25px;
+}
+
+.chat-name {
+    font-family: monospace;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.chat-bubble p:last-child {
+    margin-bottom: 0;
+}
+
+/* CONTACT LINKS */
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface);
+    text-decoration: none;
+    transition: transform 0.2s ease,
+                background 0.2s ease;
+}
+
+.contact-link:hover {
+    transform: translateX(4px);
+    background: var(--ice-blue);
+    color: #201714;
+}
+
+.contact-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ice-blue);
+    color: #201714;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font-family: monospace;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.contact-link > span:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-link strong {
+    font-size: 15px;
+}
+
+.contact-link small {
+    font-family: monospace;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.contact-link > span:last-child {
+    font-size: 20px;
+}
+
+.messenger-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 2px dashed var(--steel-blue);
+    font-family: monospace;
+    font-size: 12px;
+}
+
+/* SIDE WINDOW */
+
+.contact-side-content {
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.contact-decoration {
+    font-size: 2.5rem;
+    color: var(--steel-blue);
+    letter-spacing: 10px;
+    margin-bottom: 20px;
+}
+
+.contact-decoration.bottom {
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+.contact-side-content h3 {
+    font-size: 1.8rem;
+    color: var(--espresso);
+    margin-bottom: 15px;
+}
+
+.contact-side-content p {
+    line-height: 1.7;
+}
+
+.contact-interests {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.contact-interests span {
+    background: var(--ice-blue);
+    color: #201714;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .messenger-content {
+        padding: 15px;
+    }
+
+    .contact-side-content {
+        padding: 25px 15px;
+    }
+
+    .contact-decoration {
+        font-size: 2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-link {
+        transition: none;
+    }
+}
+
+/* =========================================
+   AvaOS Typography System
+   ========================================= */
+
+:root {
+    --font-display: Georgia, "Times New Roman", serif;
+    --font-body: Georgia, serif;
+    --font-retro: "Courier New", Courier, monospace;
+}
+
+/* GENERAL TEXT */
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.75;
+    letter-spacing: 0.1px;
+}
+
+/* HERO TITLE */
+
+.hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 6.5vw, 6rem);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -3px;
+    text-transform: uppercase;
+}
+
+.hero .exe {
+    font-family: var(--font-retro);
+    font-size: 0.35em;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+/* HERO SUBTITLE */
+
+.hero-subtitle {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+/* SECTION HEADINGS */
+
+section h2 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: bold;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+}
+
+/* WINDOW HEADINGS */
+
+.project-details h3,
+.education-content h3,
+.experience-content h3,
+.creative-content h3,
+.contact-side-content h3,
+.resume-content h3 {
+    font-family: var(--font-display);
+    font-weight: bold;
+    letter-spacing: -0.5px;
+}
+
+/* RETRO COMPUTER TEXT */
+
+.nav-titlebar,
+.window-titlebar,
+.project-titlebar,
+.nav-links,
+.retro-button,
+.project-link,
+.section-label,
+.education-label,
+.experience-category,
+.creative-category,
+.tech-tags,
+.course-tags,
+.desktop-taskbar,
+.messenger-status,
+.contact-link small {
+    font-family: var(--font-retro);
+}
+
+/* WINDOW TITLE BARS */
+
+.window-titlebar,
+.project-titlebar,
+.nav-titlebar {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* NAVIGATION */
+
+.nav-links a {
+    font-family: var(--font-retro);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0;
+}
+
+/* SECTION LABELS */
+
+.section-label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* BODY PARAGRAPHS */
+
+section p {
+    line-height: 1.75;
+}
+
+/* RETRO WELCOME WINDOW */
+
+.welcome-window p {
+    font-family: var(--font-retro);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* MOBILE TYPOGRAPHY */
+
+@media (max-width: 600px) {
+
+    .hero h1 {
+        font-size: clamp(2.2rem, 10vw, 3.5rem);
+        letter-spacing: -1.5px;
+    }
+
+    section h2 {
+        font-size: clamp(1.8rem, 7vw, 2.5rem);
+    }
+
+    .hero-subtitle {
+        font-size: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .welcome-window p {
+        font-size: 13px;
+    }
+}
+
+/* Keep JEFFERSON.exe together */
+
+.hero-title .name-line {
+    display: block;
+    white-space: nowrap;
+}
+
+.hero h1.hero-title {
+    font-size: clamp(2rem, 4.5vw, 4.5rem);
+    overflow-wrap: normal;
+}
+
+.hero-title .exe {
+    font-size: 0.3em;
+    vertical-align: baseline;
+}
+
+/* Smaller screens */
+
+@media (max-width: 800px) {
+    .hero h1.hero-title {
+        font-size: clamp(1.6rem, 7vw, 3.5rem);
+    }
+}
+
+/* =========================================
+   AvaOS Y2K Details
+   ========================================= */
+
+/* Decorative heading sparkle */
+
+.heading-sparkle {
+    display: inline-block;
+    color: var(--steel-blue);
+    margin-left: 8px;
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.6;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2) rotate(15deg);
+    }
+}
+
+/* Blinking welcome window cursor */
+
+.welcome-window .window-content::after {
+    content: "▌";
+    display: inline-block;
+    color: var(--steel-blue);
+    font-family: monospace;
+    animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Retro button interactions */
+
+.retro-button,
+.project-link {
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.retro-button:active,
+.project-link:active {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 var(--espresso);
+}
+
+/* Subtle window highlight */
+
+.project-window,
+.creative-window,
+.experience-window {
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.project-window:hover,
+.creative-window:hover,
+.experience-window:hover {
+    border-color: var(--steel-blue);
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .heading-sparkle,
+    .welcome-window .window-content::after {
+        animation: none;
+    }
+
+    .retro-button,
+    .project-link,
+    .project-window,
+    .creative-window,
+    .experience-window {
+        transition: none;
+    }
+}
+
+/* =========================================
+   AvaOS Portfolio Images
+   ========================================= */
+
+.project-preview,
+.creative-preview {
+    overflow: hidden;
+    padding: 0;
+}
+
+/* Project screenshots */
+
+.project-image {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.3s ease;
+}
+
+/* Creative portfolio photos */
+
+.creative-image {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.3s ease;
+}
+
+/* Subtle hover zoom */
+
+.project-window:hover .project-image,
+.creative-window:hover .creative-image {
+    transform: scale(1.04);
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .project-image {
+        height: 180px;
+    }
+
+    .creative-image {
+        height: 210px;
+    }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .project-image,
+    .creative-image {
         transition: none;
     }
 }
