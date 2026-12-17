@@ -9,20 +9,104 @@
 
 <body>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#interests">Interests</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
+<nav class="desktop-nav">
+    <div class="nav-titlebar">
+        <span>✦ AvaOS.exe</span>
+
+        <div class="nav-actions">
+            <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            aria-pressed="false">
+            ☾ Dark Mode
+            </button>
+
+            <span class="window-controls" aria-hidden="true">
+            ▁ □ ×
+            </span>
+        </div>
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
 </nav>
 
-<header>
-    <h1>Ava Jefferson</h1>
-    <p>Computer Science • Musical Theatre • Chinese Studies</p>
-    <img src="images/profile.jpg"
-     alt="Portrait of Ava Jefferson"
-     class="profile-photo">
+<header id="home" class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+            <p class="hero-label">WELCOME TO MY DIGITAL SPACE ✦</p>
+
+            <h1>
+                AVA<br>
+                JEFFERSON<span class="exe">.exe</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Computer Scientist ✧ Musical Theatre Performer<br>
+                Chinese & Asian Studies Scholar
+            </p>
+
+            <div class="retro-window welcome-window">
+                <div class="window-titlebar">
+                    <span>✦ welcome.txt</span>
+                    <span aria-hidden="true">▁ □ ×</span>
+                </div>
+
+                <div class="window-content">
+                    <p>
+                        hi! i'm ava, a developer, performer, and
+                        storyteller interested in the creative
+                        possibilities where technology, art,
+                        and culture meet. ♡
+                    </p>
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="retro-button">
+                    📁 View My Work
+                </a>
+
+                <a href="#contact" class="retro-button">
+                    ✦ Get in Touch
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="retro-window photo-window">
+                <div class="window-titlebar">
+                    <span>ava.jpg</span>
+                    <span aria-hidden="true">▁ □ ×</span>
+                </div>
+
+                <img
+                    src="images/profile.jpg"
+                    alt="Portrait of Ava Jefferson"
+                    class="hero-photo">
+            </div>
+
+            <span class="hero-sparkle" aria-hidden="true">✧</span>
+        </div>
+
+    </div>
+
+    <div class="desktop-taskbar">
+        <span>✦ Start</span>
+        <span>📁 ♫ ✧</span>
+        <span>AvaOS v1.0</span>
+    </div>
+
 </header>
 
 <section id="about">
@@ -71,78 +155,167 @@
     </div>
 </section>
 
-<section id="projects">
-    <h2>Projects</h2>
+<section id="projects" class="projects-section">
 
-    <div class="card">
-        <h3>Portfolio Website</h3>
+    <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">📁</span>
+        <div>
+            <p class="section-label">C:\AVAOS\PROJECTS</p>
+            <h2>My Projects<span class="heading-sparkle">✧</span></h2>
+        </div>
+    </div>
 
-    <p>
-        A personal portfolio website showcasing my projects,
-        technical skills, and interests in computer science,
-        musical theatre, and creative computing.
+    <p class="section-intro">
+        A collection of things I've built, designed, and
+        developed through coursework and creative exploration.
     </p>
 
-    <p>
-        <strong>Technologies:</strong>
-        HTML, CSS, GitHub Pages
-    </p>
+    <div class="projects-grid">
 
-    <a href="https://github.com/KingKyoko/KingKyoko.github.io"
-       target="_blank"
-       rel="noopener noreferrer">
-        View Project on GitHub
-    </a>
+        <!-- ADA'S CLOSET -->
+
+        <article class="project-window">
+
+            <div class="project-titlebar">
+                <span>👗 adas-closet.exe</span>
+                <span class="project-controls" aria-hidden="true">▁ □ ×</span>
+            </div>
+
+            <div class="project-body">
+
+                <div class="project-preview closet-preview" aria-hidden="true">
+                    <span class="preview-icon">✿</span>
+                    <span class="preview-name">Ada's Closet</span>
+                    <span class="preview-caption">VIRTUAL WARDROBE</span>
+                </div>
+
+                <div class="project-details">
+                    <h3>Ada's Closet</h3>
+
+                    <p>
+                        A collaborative virtual closet web application
+                        that helps users organize clothing and generate
+                        outfits. I focused on front-end development,
+                        including the homepage, clothing upload interface,
+                        closet display, and outfit generation interface.
+                    </p>
+
+                    <div class="tech-tags" aria-label="Technologies used">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+                        <span>Express</span>
+                    </div>
+
+                    <a
+                        href="https://github.com/KingKyoko/Adas-Closet"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View on GitHub ↗
+                    </a>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- EXPENSE TRACKER -->
+
+        <article class="project-window">
+
+            <div class="project-titlebar">
+                <span>📊 expense-tracker.exe</span>
+                <span class="project-controls" aria-hidden="true">▁ □ ×</span>
+            </div>
+
+            <div class="project-body">
+
+                <div class="project-preview expense-preview" aria-hidden="true">
+                    <span class="preview-icon">▥</span>
+                    <span class="preview-name">Expense Tracker</span>
+                    <span class="preview-caption">PERSONAL FINANCE</span>
+                </div>
+
+                <div class="project-details">
+                    <h3>JavaScript Expense Tracker</h3>
+
+                    <p>
+                        A personal finance web application for tracking
+                        expenses, managing salary payments, and viewing
+                        financial summaries. I implemented the salary
+                        management and summary features for my COSC 301
+                        Software Engineering coursework.
+                    </p>
+
+                    <div class="tech-tags" aria-label="Technologies used">
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Vitest</span>
+                    </div>
+
+                    <a
+                        href="https://github.com/KingKyoko/Jefferson-ExpenseTracker-JS"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View on GitHub ↗
+                    </a>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- PORTFOLIO WEBSITE -->
+
+        <article class="project-window">
+
+            <div class="project-titlebar">
+                <span>💻 avaos-portfolio.exe</span>
+                <span class="project-controls" aria-hidden="true">▁ □ ×</span>
+            </div>
+
+            <div class="project-body">
+
+                <div class="project-preview portfolio-preview" aria-hidden="true">
+                    <span class="preview-icon">✧</span>
+                    <span class="preview-name">AvaOS</span>
+                    <span class="preview-caption">PERSONAL PORTFOLIO</span>
+                </div>
+
+                <div class="project-details">
+                    <h3>Portfolio Website</h3>
+
+                    <p>
+                        A personal portfolio showcasing my projects,
+                        technical skills, and interests in computer
+                        science, musical theatre, and creative computing.
+                        Designed with a retro desktop-inspired interface.
+                    </p>
+
+                    <div class="tech-tags" aria-label="Technologies used">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>GitHub Pages</span>
+                    </div>
+
+                    <a
+                        href="https://github.com/KingKyoko/KingKyoko.github.io"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View on GitHub ↗
+                    </a>
+                </div>
+
+            </div>
+        </article>
+
     </div>
-
-    <div class="card">
-        <h3>Ada's Closet</h3>
-
-        <p>
-        A collaborative virtual closet web application designed
-        to help users organize their clothing and create outfits.
-        I focused on front-end development, including the homepage,
-        clothing upload interface, closet display, and outfit
-        generation interface.
-        </p>
-
-        <p>
-        <strong>Technologies:</strong>
-        HTML, CSS, JavaScript, Node.js, Express
-        </p>
-
-        <a href="https://github.com/KingKyoko/Adas-Closet"
-        target="_blank"
-        rel="noopener noreferrer">
-        View Project on GitHub
-        </a>
-    </div>
-
-    <div class="card">
-        <h3>JavaScript Expense Tracker</h3>
-
-        <p>
-        A personal finance web application that allows users
-        to track expenses, manage salary payments, and view
-        financial summaries. I implemented the salary management
-        and summary features as part of my COSC 301 Software
-        Engineering coursework.
-        </p>
-
-        <p>
-        <strong>Technologies:</strong>
-        JavaScript, Node.js, Express, HTML, CSS, Vitest
-        </p>
-
-        <a href="https://github.com/KingKyoko/Jefferson-ExpenseTracker-JS"
-        target="_blank"
-        rel="noopener noreferrer">
-        View Project on GitHub
-        </a>
-    </div>
-
-
-
 </section>
 
 <section id="contact">
@@ -169,6 +342,8 @@
         </a>
     </p>
 </section>
+
+<script src="theme.js"></script>
 
 </body>
 </html>
